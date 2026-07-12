@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Category,Brand,Unit_Price
+P001,Corona Extra,Beer,Corona,180
+P002,Budweiser Premium,Beer,Budweiser,170
+P003,Hoegaarden White,Wheat Beer,Hoegaarden,220
+P004,Stella Artois,Premium Beer,Stella,240
+P005,Beck's Ice,Lager,Beck's,165
+P006,King Cobra,Strong Beer,King Cobra,160
+P007,Bud Light,Light Beer,Budweiser,150
+P008,Michelob Ultra,Low Carb,Michelob,250
+P009,Leffe Blonde,Belgian Beer,Leffe,280
+P010,Goose Island IPA,Craft Beer,Goose Island,300

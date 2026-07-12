@@ -1,0 +1,101 @@
+Employee_ID,Employee_Name,Department,Store_ID,Designation
+EMP001,Qabil Sen,Supply Chain,S006,Manager
+EMP002,Upasna Sachar,Supply Chain,S002,Manager
+EMP003,Liam Ranganathan,Supply Chain,S007,Analyst
+EMP004,Yatin Sathe,Sales,S007,Executive
+EMP005,Karan Gole,Finance,S004,Executive
+EMP006,Pallavi Reddy,Marketing,S002,Analyst
+EMP007,Yashodhara Hegde,Sales,S004,Executive
+EMP008,Aditya Subramaniam,Finance,S003,Manager
+EMP009,Charles Basak,Sales,S003,Executive
+EMP010,Baghyawati Tripathi,Marketing,S003,Analyst
+EMP011,Rushil Sarkar,Marketing,S002,Manager
+EMP012,Omya Barman,Supply Chain,S008,Analyst
+EMP013,Michael Andra,Operations,S008,Analyst
+EMP014,Dipta Tak,Operations,S006,Analyst
+EMP015,Mahika Guha,Finance,S003,Executive
+EMP016,Theodore Palla,Sales,S008,Executive
+EMP017,Jagdish Gara,Finance,S005,Analyst
+EMP018,Waida Warrior,Sales,S006,Analyst
+EMP019,Odika Deep,Sales,S005,Executive
+EMP020,Faras Gade,Supply Chain,S001,Manager
+EMP021,Devansh Warrior,Finance,S005,Manager
+EMP022,Vasana Seth,Sales,S007,Executive
+EMP023,Lajita Kalita,Operations,S001,Executive
+EMP024,Gaurang Nazareth,Operations,S004,Executive
+EMP025,Dipta Gade,Operations,S008,Analyst
+EMP026,Yashasvi Sampath,Marketing,S001,Executive
+EMP027,Arjun Kapadia,Sales,S006,Analyst
+EMP028,Krisha Amble,Sales,S003,Manager
+EMP029,Ekani Sandhu,Marketing,S008,Executive
+EMP030,Aadi Oza,Operations,S003,Executive
+EMP031,Alka Guha,Finance,S005,Executive
+EMP032,Girik Bali,Supply Chain,S006,Analyst
+EMP033,Prisha Tara,Operations,S001,Analyst
+EMP034,Bhavna Raval,Finance,S002,Executive
+EMP035,Vedant Shankar,Sales,S007,Executive
+EMP036,Yash Mahajan,Finance,S003,Executive
+EMP037,Ekbal Dara,Sales,S003,Executive
+EMP038,Vedika Ahluwalia,Finance,S007,Manager
+EMP039,Aarush Basak,Operations,S002,Executive
+EMP040,Ganga Sheth,Operations,S007,Analyst
+EMP041,Anamika Arya,Finance,S003,Analyst
+EMP042,Umang Bhatti,Operations,S002,Analyst
+EMP043,Leena Dua,Supply Chain,S006,Manager
+EMP044,William Saini,Finance,S005,Manager
+EMP045,Alexander Karan,Marketing,S006,Executive
+EMP046,Fiyaz Kata,Marketing,S004,Manager
+EMP047,Jacob Shankar,Marketing,S002,Executive
+EMP048,Hema Pandya,Sales,S001,Analyst
+EMP049,Patrick Mahajan,Finance,S003,Analyst
+EMP050,Yashawini Pillai,Supply Chain,S003,Manager
+EMP051,Yatin Iyer,Marketing,S003,Analyst
+EMP052,Hemani Bhattacharyya,Supply Chain,S001,Executive
+EMP053,Samaksh Kalla,Finance,S004,Executive
+EMP054,Liam Srivastava,Operations,S005,Analyst
+EMP055,Radhika Kaur,Supply Chain,S004,Analyst
+EMP056,Sanya Mani,Marketing,S005,Executive
+EMP057,Urmi Kapadia,Marketing,S006,Analyst
+EMP058,Simon Yadav,Operations,S008,Executive
+EMP059,Hredhaan Kapadia,Finance,S007,Analyst
+EMP060,Hemangini Banik,Operations,S007,Manager
+EMP061,Aradhana Bath,Marketing,S003,Executive
+EMP062,Panini Bhattacharyya,Sales,S008,Executive
+EMP063,Chatresh Ahuja,Operations,S002,Analyst
+EMP064,Ekalinga Ahuja,Operations,S002,Executive
+EMP065,Tara Sagar,Sales,S003,Executive
+EMP066,Panini Sethi,Supply Chain,S003,Executive
+EMP067,Balveer Joshi,Sales,S004,Executive
+EMP068,Aditya Patel,Finance,S001,Executive
+EMP069,Benjamin Parmer,Sales,S007,Analyst
+EMP070,Amrita Ghosh,Finance,S004,Executive
+EMP071,Ekansh Dube,Sales,S006,Manager
+EMP072,Dhriti Sen,Sales,S006,Manager
+EMP073,Oni Bhakta,Finance,S003,Manager
+EMP074,Anmol Raval,Sales,S005,Executive
+EMP075,Kamya Chada,Marketing,S008,Executive
+EMP076,Chanakya Butala,Operations,S001,Manager
+EMP077,Yashoda Sama,Sales,S005,Manager
+EMP078,Benjamin Issac,Marketing,S007,Manager
+EMP079,Yahvi Gole,Finance,S004,Executive
+EMP080,Gopal Bail,Sales,S001,Manager
+EMP081,Anay Sharaf,Supply Chain,S008,Manager
+EMP082,Anusha Joshi,Sales,S008,Analyst
+EMP083,Ishita Lanka,Operations,S001,Analyst
+EMP084,Harrison Patel,Operations,S004,Analyst
+EMP085,Divya Taneja,Marketing,S005,Executive
+EMP086,Charan Sethi,Sales,S006,Manager
+EMP087,Jairaj Sethi,Operations,S007,Manager
+EMP088,Chasmum Deshmukh,Sales,S006,Manager
+EMP089,Hemangini Murthy,Operations,S001,Executive
+EMP090,Osha Rao,Supply Chain,S001,Analyst
+EMP091,Qasim Chada,Supply Chain,S006,Executive
+EMP092,Aarav Vaidya,Sales,S006,Manager
+EMP093,Yashoda Baral,Finance,S004,Analyst
+EMP094,Ati Yogi,Sales,S006,Manager
+EMP095,Charvi Bala,Sales,S006,Analyst
+EMP096,Orinder Bhatnagar,Finance,S003,Analyst
+EMP097,Fiyaz Natarajan,Supply Chain,S008,Analyst
+EMP098,Warjas Som,Marketing,S003,Manager
+EMP099,Madhavi Baral,Supply Chain,S001,Executive
+EMP100,Thomas Bumb,Marketing,S001,Manager
